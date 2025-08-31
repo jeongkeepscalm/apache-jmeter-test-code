@@ -1,0 +1,32 @@
+-- src/main/resources/data.sql
+
+INSERT INTO USERS (id, pwd) VALUES ('user1', 'pass1');
+INSERT INTO USERS (id, pwd) VALUES ('user2', 'pass2');
+INSERT INTO USERS (id, pwd) VALUES ('user3', 'pass3');
+INSERT INTO USERS (id, pwd) VALUES ('user4', 'pass4');
+INSERT INTO USERS (id, pwd) VALUES ('user5', 'pass5');
+INSERT INTO USERS (id, pwd) VALUES ('user6', 'pass6');
+INSERT INTO USERS (id, pwd) VALUES ('user7', 'pass7');
+INSERT INTO USERS (id, pwd) VALUES ('user8', 'pass8');
+INSERT INTO USERS (id, pwd) VALUES ('user9', 'pass9');
+INSERT INTO USERS (id, pwd) VALUES ('user10', 'pass10');
+INSERT INTO USERS (id, pwd) VALUES ('user11', 'pass11');
+INSERT INTO USERS (id, pwd) VALUES ('user12', 'pass12');
+INSERT INTO USERS (id, pwd) VALUES ('user13', 'pass13');
+INSERT INTO USERS (id, pwd) VALUES ('user14', 'pass14');
+INSERT INTO USERS (id, pwd) VALUES ('user15', 'pass15');
+INSERT INTO USERS (id, pwd) VALUES ('user16', 'pass16');
+INSERT INTO USERS (id, pwd) VALUES ('user17', 'pass17');
+INSERT INTO USERS (id, pwd) VALUES ('user18', 'pass18');
+INSERT INTO USERS (id, pwd) VALUES ('user19', 'pass19');
+INSERT INTO USERS (id, pwd) VALUES ('user20', 'pass20');
+INSERT INTO USERS (id, pwd) VALUES ('user21', 'pass21');
+INSERT INTO USERS (id, pwd) VALUES ('user22', 'pass22');
+INSERT INTO USERS (id, pwd) VALUES ('user23', 'pass23');
+INSERT INTO USERS (id, pwd) VALUES ('user24', 'pass24');
+INSERT INTO USERS (id, pwd) VALUES ('user25', 'pass25');
+INSERT INTO USERS (id, pwd) VALUES ('user26', 'pass26');
+INSERT INTO USERS (id, pwd) VALUES ('user27', 'pass27');
+INSERT INTO USERS (id, pwd) VALUES ('user28', 'pass28');
+INSERT INTO USERS (id, pwd) VALUES ('user29', 'pass29');
+INSERT INTO USERS (id, pwd) VALUES ('user30', 'pass30');

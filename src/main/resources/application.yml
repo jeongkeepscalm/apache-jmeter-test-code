@@ -1,0 +1,51 @@
+server:
+  port: 8080
+
+spring:
+  # H2 ?????? ??
+  datasource:
+    url: jdbc:h2:mem:testdb # ???? ??? ??
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  # JPA (Java Persistence API) ??
+  jpa:
+    hibernate:
+      ddl-auto: create-drop # ?????? ?? ? ??? ??, ?? ? ??
+    properties:
+      hibernate:
+        format_sql: true # SQL ??? ?? ?? ???
+    show-sql: false # ???? SQL ??? ??? ??
+    defer-datasource-initialization: true # JPA? ???? ?? ??? ? data.sql? ??
+
+  # H2 ?? ??? (http://localhost:8080/h2-console ?? DB ?? ??)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+# application.yml ? ??
+logging:
+  level:
+    root: info # ?? ?? ??
+    com.example.jmeterproject: debug # ???? ???? debug ??? ??
+    org.hibernate.SQL: debug # JPA? ???? SQL ?? ??
+    org.hibernate.type.descriptor.sql.BasicBinder: trace # SQL? ????? ???? ??? ??
+
+  file:
+    name: logs/app.log  # 로그를 저장할 기본 파일 경로와 이름
+
+    logback:
+      rollingpolicy:
+        # 아카이브된 로그 파일의 이름 패턴 (매일 새로운 파일 생성)
+        file-name-pattern: logs/archived/app-%d{yyyy-MM-dd}.%i.log
+
+        # 개별 로그 파일의 최대 크기 (기본 10MB)
+        max-file-size: 10MB
+
+        # 보관할 로그 파일의 총 최대 크기 (오래된 파일부터 삭제)
+        total-size-cap: 1GB
+
+        # 최대 보관 일수
+        max-history: 30
